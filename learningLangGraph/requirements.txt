@@ -1,3 +1,7 @@
 ipython
 typing
 langgraph
+langchain
+langchain_google_genai
+dotenv
+langchain_core
